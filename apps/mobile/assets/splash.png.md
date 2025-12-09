@@ -1,0 +1,3 @@
+# Placeholder for splash screen
+
+# Replace this with your actual splash image
